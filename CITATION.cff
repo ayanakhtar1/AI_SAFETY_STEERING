@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Mitigating Safety Degradation in Activation Steering via Layer-Wise Refusal-Direction Orthogonalization"
+authors:
+  - name: "AI Safety Steering Authors"
+date-released: 2026-05-19
+license: "MIT"
+version: 0.1.0
+keywords:
+  - "activation steering"
+  - "mechanistic interpretability"
+  - "AI safety"
+  - "alignment"

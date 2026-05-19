@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data outputs (keep structure only)
+data/**
+!data/README.md
+!data/prompts/.gitkeep
+!data/results/.gitkeep
+
+# Private notes and drafts
+docs/01_ideas_and_notes.md
+docs/02_literature.md
+docs/03_methodology.md
+docs/04_experiments_log.md
+README1.md
